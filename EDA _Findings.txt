@@ -1,0 +1,11 @@
+EDA Findings – Task 10
+
+1. Dataset contains ___ rows and ___ columns.
+2. Missing values were minimal and manageable.
+3. Math scores showed slight right skewness.
+4. Outliers were detected using IQR method.
+5. Outliers were removed to reduce skewness.
+6. Strong correlation observed between math and reading scores.
+7. Cleaned dataset exported for further analysis.
+8. Math score has strong positive correlation with reading score
+9. Writing score correlates with reading score
